@@ -232,12 +232,59 @@
 
       el.setAttribute('data-estado', aberto ? 'aberto' : 'fechado');
       texto.textContent = aberto
-        ? 'Aberto agora • Fecha às ' + fmtHora(fecha)
-        : 'Fechado agora • Abre às ' + fmtHora(abre);
+        ? 'Aberto agora, fecha às ' + fmtHora(fecha)
+        : 'Fechado agora, abre às ' + fmtHora(abre);
     }
 
     atualizar();
     setInterval(atualizar, 60000);
+  })();
+
+  /* ---------- Barra fixa mobile (revela após a primeira dobra para não cortar o emblema) ---------- */
+  (function initBarraMobile() {
+    var barra = document.querySelector('.barra-mobile');
+    var referenciaHero = document.querySelector('.hero__botoes') || document.querySelector('.hero');
+    if (!barra || !referenciaHero) {
+      return;
+    }
+
+    function aplicarEstado(visivel) {
+      barra.classList.toggle('barra-mobile--visivel', visivel);
+      var ehMobile = window.innerWidth < 768;
+      barra.setAttribute('aria-hidden', String(ehMobile && !visivel));
+      if ('inert' in barra) {
+        barra.inert = ehMobile && !visivel;
+      }
+    }
+
+    if ('IntersectionObserver' in window) {
+      var observadorBarra = new IntersectionObserver(function (entradas) {
+        entradas.forEach(function (entrada) {
+          var passouDoHero = !entrada.isIntersecting && entrada.boundingClientRect.bottom < 0;
+          aplicarEstado(passouDoHero);
+        });
+      }, { threshold: 0 });
+
+      observadorBarra.observe(referenciaHero);
+    } else {
+      aplicarEstado(true);
+    }
+
+    window.addEventListener('resize', debounce(function () {
+      aplicarEstado(barra.classList.contains('barra-mobile--visivel'));
+    }, 150));
+  })();
+
+  /* ---------- Fallback resiliente do mapa ---------- */
+  (function initMapa() {
+    var mapaIframe = document.querySelector('.localizacao__mapa iframe');
+    if (!mapaIframe) {
+      return;
+    }
+
+    mapaIframe.addEventListener('error', function () {
+      mapaIframe.classList.remove('is-loaded');
+    });
   })();
 
   /* ---------- Ano automático no rodapé ---------- */

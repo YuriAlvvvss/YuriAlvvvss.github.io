@@ -1,9 +1,9 @@
 /* ========================================
-   CASA DO NORTE SABOR DA ROÇA — Service Worker
-   Cache offline e performance (v8)
+   CASA DO NORTE SABOR DA ROÇA: Service Worker
+   Cache offline e performance (v9)
    ======================================== */
 
-const NOME_CACHE = 'sabor-da-roca-v8';
+const NOME_CACHE = 'sabor-da-roca-v9';
 const URLS_CACHE = [
   './',
   './index.html',
@@ -27,13 +27,13 @@ const HTML_OFFLINE = `<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Casa do Norte Sabor da Roça — Offline</title>
+  <title>Casa do Norte Sabor da Roça | Offline</title>
   <style>
-    body{font-family:'Segoe UI',system-ui,sans-serif;display:flex;justify-content:center;align-items:center;min-height:100vh;margin:0;background:#F4E6CE;color:#5A1903;text-align:center;padding:2rem}
-    .offline{max-width:420px;background:#FFF7E8;border:1px solid rgba(90,25,3,.14);border-top:4px solid #E88005;border-radius:16px;padding:2rem}
-    h1{font-size:1.5rem;margin:0 0 .75rem}
+    body{font-family:'Plus Jakarta Sans','Segoe UI',system-ui,sans-serif;display:flex;justify-content:center;align-items:center;min-height:100vh;min-height:100dvh;margin:0;background:#F4E6CE;color:#5A1903;text-align:center;padding:2rem}
+    .offline{max-width:420px;background:#FFF7E8;border:1px solid rgba(90,25,3,.13);border-radius:16px;padding:2rem}
+    h1{font-family:'Bricolage Grotesque','Trebuchet MS',system-ui,sans-serif;font-size:1.5rem;margin:0 0 .75rem}
     p{color:#753219;line-height:1.6;margin:0}
-    .btn{display:inline-block;margin-top:1.5rem;padding:.85rem 1.6rem;background:#B03E11;color:#FFFFFF;border-radius:10px;text-decoration:none;font-weight:700}
+    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;white-space:nowrap;margin-top:1.5rem;padding:.72rem 1.4rem;background:#B03E11;color:#FFFDF9;border-radius:10px;text-decoration:none;font-weight:700}
     .btn:hover{background:#A63A0F}
   </style>
 </head>

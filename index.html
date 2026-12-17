@@ -22,7 +22,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Casa do Norte Sabor da Roça">
-  <meta property="og:title" content="Casa do Norte Sabor da Roça — Compra a granel no Rio Pequeno, SP">
+  <meta property="og:title" content="Casa do Norte Sabor da Roça | Compra a granel no Rio Pequeno, SP">
   <meta property="og:description" content="Temperos, farinhas, grãos, queijos, pertences para feijoada e produtos nordestinos a granel no Rio Pequeno. Consulte no WhatsApp e retire no balcão.">
   <meta property="og:url" content="https://sabordaroca.me/">
   <meta property="og:image" content="https://sabordaroca.me/assets/og-cover.jpg">
@@ -31,12 +31,14 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Casa do Norte Sabor da Roça — Compra a granel no Rio Pequeno, SP">
+  <meta name="twitter:title" content="Casa do Norte Sabor da Roça | Compra a granel no Rio Pequeno, SP">
   <meta name="twitter:description" content="Temperos, farinhas, grãos, queijos, pertences para feijoada e produtos nordestinos a granel no Rio Pequeno. Somente retirada no balcão.">
   <meta name="twitter:image" content="https://sabordaroca.me/assets/og-cover.jpg">
   <meta name="twitter:image:alt" content="Prateleira da Casa do Norte Sabor da Roça com doces, molhos, polvilho e produtos nordestinos">
 
-  <title>Casa do Norte Sabor da Roça — Compra a granel no Rio Pequeno, SP</title>
+  <title>Casa do Norte Sabor da Roça | Compra a granel no Rio Pequeno, SP</title>
+
+  <script>document.documentElement.classList.add('js');</script>
 
   <!-- Fontes otimizadas (carregamento não-bloqueante + swap) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -46,44 +48,45 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
   </noscript>
 
-  <!-- Critical CSS — primeira dobra imediata com contraste WCAG 2.1 AA -->
+  <!-- Critical CSS: primeira dobra imediata com contraste WCAG 2.1 AA -->
   <style>
+    :root{--cor-papel:#FFF7E8;--cor-fundo:#F4E6CE;--cor-superficie:#FFFDF9;--cor-branco:#FFFDF9;--cor-verde:#374001;--cor-texto:#5A1903;--cor-texto-apoio:#753219;--cor-terra:#B03E11;--cor-terra-escuro:#A63A0F;--cor-dourado:#E88005;--cor-foco:#A63A0F;--fonte-titulo:'Bricolage Grotesque','Trebuchet MS','Segoe UI',system-ui,-apple-system,sans-serif;--fonte-corpo:'Plus Jakarta Sans','Segoe UI',system-ui,-apple-system,sans-serif;--header-altura:76px}
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    html{scroll-behavior:smooth;scroll-padding-top:76px;overflow-x:clip}
-    body{font-family:'Plus Jakarta Sans','Segoe UI',system-ui,-apple-system,sans-serif;font-size:1rem;line-height:1.6;color:#5A1903;background-color:#FFF7E8;-webkit-font-smoothing:antialiased;overflow-x:hidden;overflow-x:clip}
+    html{scroll-behavior:smooth;scroll-padding-top:var(--header-altura);overflow-x:clip}
+    body{font-family:var(--fonte-corpo);font-size:1rem;line-height:1.6;color:var(--cor-texto);background-color:var(--cor-papel);-webkit-font-smoothing:antialiased;overflow-x:clip}
     img{display:block;max-width:100%;height:auto}
     a{color:inherit;text-decoration:none}
     ul{list-style:none}
-    .skip-link{position:absolute;top:-100%;left:1rem;z-index:9999;padding:.75rem 1.5rem;background-color:#B03E11;color:#FFFFFF;font-weight:700;font-size:1rem;border-radius:0 0 10px 10px;box-shadow:0 12px 28px rgba(90,25,3,.18);transition:top .2s ease}
-    .skip-link:focus{top:0;outline:3px solid #E88005;outline-offset:2px}
-    .header{position:sticky;top:0;z-index:100;background-color:#FFF7E8;color:#5A1903;border-bottom:1px solid rgba(90,25,3,.12);box-shadow:0 4px 16px rgba(90,25,3,.06)}
-    .header__container{display:flex;align-items:center;justify-content:space-between;max-width:1160px;margin:0 auto;padding:0 1.25rem;height:76px;gap:1rem}
-    .header__logo{display:inline-flex;align-items:center;gap:.7rem;line-height:1.15}
-    .header__logo-marca{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:10px;background-color:#374001;color:#E88005;flex-shrink:0}
+    .skip-link{position:fixed;top:0;left:1rem;z-index:9999;padding:.75rem 1.5rem;background-color:var(--cor-terra);color:var(--cor-branco);font-weight:700;font-size:1rem;border-radius:0 0 10px 10px;box-shadow:0 10px 24px rgba(90,25,3,.16);transform:translateY(-120%);transition:transform .2s ease}
+    .skip-link:focus,.skip-link:focus-visible{transform:translateY(0);outline:3px solid var(--cor-texto);outline-offset:2px}
+    .header{position:sticky;top:0;z-index:100;background-color:var(--cor-papel);color:var(--cor-texto);border-bottom:1px solid rgba(90,25,3,.12);box-shadow:0 2px 12px rgba(90,25,3,.05)}
+    .header__container{display:flex;align-items:center;justify-content:space-between;max-width:1160px;margin:0 auto;padding:0 1.25rem;min-height:var(--header-altura);gap:1rem}
+    .header__logo{display:inline-flex;align-items:center;gap:.7rem;line-height:1.15;flex-shrink:0}
+    .header__logo-marca{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:10px;background-color:var(--cor-verde);color:var(--cor-dourado);flex-shrink:0}
     .header__logo-textos{display:flex;flex-direction:column}
-    .header__logo-nome{font-family:'Bricolage Grotesque','Trebuchet MS','Segoe UI',sans-serif;font-size:1.25rem;font-weight:800;color:#5A1903;letter-spacing:-.02em}
-    .header__logo-sub{font-size:.75rem;font-weight:600;color:#374001}
+    .header__logo-nome{font-family:var(--fonte-titulo);font-size:1.25rem;font-weight:800;color:var(--cor-texto);letter-spacing:-.02em}
+    .header__logo-sub{font-size:.75rem;font-weight:600;color:var(--cor-verde)}
     .header__nav{display:flex;align-items:center;gap:1.5rem}
     .header__menu{display:flex;align-items:center;gap:1.5rem}
-    .header__link{font-size:.95rem;font-weight:600;color:#5A1903;padding:.5rem 0}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.85rem 1.5rem;font-family:inherit;font-size:1rem;font-weight:700;border:2px solid transparent;border-radius:10px;cursor:pointer;min-height:46px;min-width:44px;text-align:center}
-    .btn--primario{background-color:#B03E11;color:#FFFFFF}
-    .btn--secundario{background-color:transparent;color:#5A1903;border-color:#5A1903}
-    .btn--header{padding:.55rem 1.1rem;font-size:.9rem;min-height:44px;background-color:#B03E11;color:#FFFFFF}
+    .header__link{font-size:.95rem;font-weight:600;color:var(--cor-texto);padding:.5rem 0}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.72rem 1.35rem;font-family:var(--fonte-corpo);font-size:.96rem;font-weight:700;line-height:1.2;border:2px solid transparent;border-radius:10px;cursor:pointer;min-height:46px;max-height:52px;min-width:44px;white-space:nowrap;text-align:center}
+    .btn--primario{background-color:var(--cor-terra);color:var(--cor-branco)}
+    .btn--secundario{background-color:transparent;color:var(--cor-texto);border-color:var(--cor-texto)}
+    .btn--header{padding:.55rem 1.1rem;font-size:.92rem;min-height:44px;max-height:48px;background-color:var(--cor-terra);color:var(--cor-branco)}
     .header__hamburger{display:none;flex-direction:column;justify-content:center;align-items:center;gap:5px;background:none;border:none;cursor:pointer;padding:.5rem;min-height:44px;min-width:44px}
-    .header__hamburger-linha{display:block;width:24px;height:2.5px;background-color:#5A1903;border-radius:2px}
-    .hero{background-color:#F4E6CE;padding:1.75rem 0 2.5rem}
-    .hero__container{display:grid;grid-template-columns:1fr;gap:1.75rem;max-width:1160px;margin:0 auto;padding:0 1.25rem;align-items:center}
+    .header__hamburger-linha{display:block;width:24px;height:2.5px;background-color:var(--cor-texto);border-radius:2px}
+    .hero{background-color:var(--cor-fundo);padding:1.35rem 0 2.15rem}
+    .hero__container{display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem;max-width:1160px;margin:0 auto;padding:0 1.25rem;align-items:center}
     .hero__meta{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .85rem;margin-bottom:.75rem}
-    .hero__status{display:inline-flex;align-items:center;gap:.5rem;font-size:.85rem;font-weight:700;color:#374001;background-color:#FFF7E8;border:1px solid rgba(55,64,1,.2);padding:.36rem .85rem;border-radius:999px}
-    .hero__status-bolinha{width:9px;height:9px;border-radius:50%;background-color:#E88005;flex-shrink:0}
-    .hero__bairro{display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;font-weight:700;color:#A63A0F;padding:.25rem .15rem}
-    .hero__titulo{font-family:'Bricolage Grotesque','Trebuchet MS','Segoe UI',sans-serif;font-size:clamp(1.85rem,3.4vw,2.75rem);font-weight:800;color:#5A1903;line-height:1.08;letter-spacing:-.025em;margin-bottom:.75rem}
-    .hero__subtitulo{font-size:clamp(.96rem,1.45vw,1.06rem);color:#753219;max-width:520px;line-height:1.55;margin-bottom:1.25rem}
+    .hero__status{display:inline-flex;align-items:center;gap:.5rem;font-size:.85rem;font-weight:700;font-variant-numeric:tabular-nums;color:var(--cor-verde);background-color:var(--cor-papel);border:1px solid rgba(55,64,1,.2);padding:.36rem .85rem;border-radius:999px}
+    .hero__status-bolinha{width:9px;height:9px;border-radius:50%;background-color:var(--cor-dourado);flex-shrink:0}
+    .hero__bairro{display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;font-weight:700;color:var(--cor-terra-escuro);padding:.25rem .15rem}
+    .hero__titulo{font-family:var(--fonte-titulo);font-size:clamp(1.85rem,3.4vw,2.75rem);font-weight:800;color:var(--cor-texto);line-height:1.08;letter-spacing:-.025em;margin-bottom:.75rem;overflow-wrap:break-word;text-wrap:balance}
+    .hero__subtitulo{font-size:clamp(.96rem,1.45vw,1.06rem);color:var(--cor-texto-apoio);max-width:520px;line-height:1.55;margin-bottom:1.25rem}
     .hero__botoes{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:.9rem}
-    .hero__aviso-retirada{display:inline-flex;align-items:center;gap:.45rem;font-size:.875rem;line-height:1.45;color:#374001;max-width:560px}
+    .hero__aviso-retirada{display:inline-flex;align-items:flex-start;gap:.45rem;font-size:.875rem;line-height:1.45;color:var(--cor-verde);max-width:560px}
     .hero__marca{display:flex;justify-content:center;align-items:center}
-    .hero__marca-card{width:min(100%,220px);padding:.6rem;border-radius:20px;background-color:#FFF7E8;border:1px solid rgba(90,25,3,.10);box-shadow:0 20px 44px rgba(90,25,3,.10)}
+    .hero__marca-card{width:min(100%,210px);padding:.55rem;border-radius:20px;background-color:var(--cor-papel);border:1px solid rgba(90,25,3,.12);box-shadow:0 12px 28px rgba(90,25,3,.09)}
     .hero__marca-card img{width:100%;height:auto;object-fit:contain;border-radius:14px}
     @media (min-width:769px){
       .hero__marca-card{width:min(100%,300px);padding:.75rem;border-radius:24px}
@@ -91,14 +94,14 @@
     }
     @media (min-width:1024px){
       .hero{padding:2rem 0 2.4rem}
-      .hero__container{grid-template-columns:1.15fr .85fr;gap:2.5rem}
+      .hero__container{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:2.5rem}
       .hero__marca-card{width:min(100%,330px)}
     }
     @media (max-width:1023px){
-      .header__hamburger{display:flex}
-      .header__nav{position:fixed;top:76px;left:0;right:0;bottom:0;height:calc(100vh - 76px);height:calc(100dvh - 76px);width:100%;z-index:101;flex-direction:column;background-color:#FFF7E8;padding:2rem 1.25rem;gap:1.5rem;overflow-y:auto;visibility:hidden;transform:translateX(100%)}
-      .header__nav--aberto{transform:none;visibility:visible}
-      .header__menu{flex-direction:column;gap:.75rem;width:100%}
+      .js .header__hamburger{display:flex}
+      .js .header__nav{position:fixed;top:var(--header-altura);left:0;right:0;bottom:0;height:calc(100vh - var(--header-altura));height:calc(100dvh - var(--header-altura));width:100%;z-index:101;flex-direction:column;background-color:var(--cor-papel);padding:2rem 1.25rem;gap:1.5rem;overflow-y:auto;visibility:hidden;transform:translateX(100%)}
+      .js .header__nav--aberto{transform:none;visibility:visible}
+      .js .header__menu{flex-direction:column;gap:.75rem;width:100%}
     }
   </style>
 
@@ -179,7 +182,7 @@
           "name": "Vocês fazem entrega ou é só retirada no balcão?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Trabalhamos somente com retirada no balcão — no momento não fazemos entregas. Você pode mandar mensagem no WhatsApp antes de vir para confirmar a disponibilidade dos itens e pedir para deixarmos tudo separado."
+            "text": "Trabalhamos somente com retirada no balcão, no momento não fazemos entregas. Você pode mandar mensagem no WhatsApp antes de vir para confirmar os itens e pedir para deixar tudo separado."
           }
         },
         {
@@ -187,7 +190,7 @@
           "name": "Posso comprar a granel em pequenas quantidades?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pode sim! Você escolhe exatamente a quantidade que precisar — de pequenas porções de temperos e especiarias até pacotes maiores de farinhas e grãos — e pesamos tudo na hora no balcão."
+            "text": "Pode sim! Você escolhe exatamente a quantidade que precisar, de pequenas porções de temperos e especiarias até pacotes maiores de farinhas e grãos. Pesamos tudo na hora no balcão."
           }
         },
         {
@@ -195,7 +198,7 @@
           "name": "Quais formas de pagamento vocês aceitam?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Aceitamos PIX, cartão de crédito e débito, vale-alimentação/refeição e dinheiro diretamente no balcão."
+            "text": "Aceitamos PIX, cartão de crédito e débito, vale-alimentação, vale-refeição e dinheiro direto no caixa."
           }
         },
         {
@@ -203,7 +206,7 @@
           "name": "Qual é o horário de funcionamento e o endereço da loja?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Funcionamos de segunda a sábado, das 09h às 21h, e aos domingos, das 09h às 14h, na R. Barone Mercadante, 60 — Rio Pequeno, São Paulo/SP, CEP 05399-010."
+            "text": "Funcionamos de segunda a sábado, das 09h às 21h, e aos domingos, das 09h às 14h, na R. Barone Mercadante, 60, Rio Pequeno, São Paulo/SP, CEP 05399-010."
           }
         },
         {
@@ -211,7 +214,7 @@
           "name": "Posso confirmar pelo WhatsApp o que tem disponível hoje?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Com certeza! É só chamar no WhatsApp (11) 92134-7467 perguntando pelos produtos que procura. Confirmamos na hora para você passar na loja com tranquilidade."
+            "text": "Com certeza! É só chamar no WhatsApp (11) 92134-7467 perguntando pelos produtos que procura. Confirmamos na hora para você vir com tranquilidade."
           }
         }
       ]
@@ -224,13 +227,6 @@
     <style>
       .carrossel__pista{overflow-x:auto}
       .carrossel__btn,.carrossel__controles{display:none}
-      @media (max-width:1023px){
-        .header__container{flex-wrap:wrap;height:auto;min-height:76px;padding-top:.75rem;padding-bottom:.75rem;row-gap:.5rem}
-        .header__hamburger{display:none !important}
-        .header__nav{position:static;visibility:visible;transform:none;width:100%;flex-direction:column;align-items:stretch;gap:.75rem;padding:.5rem 0;background:transparent;overflow:visible}
-        .header__menu{flex-direction:column;align-items:flex-start;gap:.25rem}
-        .btn--header{justify-content:center}
-      }
     </style>
   </noscript>
 </head>
@@ -241,7 +237,7 @@
   <!-- ========== 1. HEADER FIXO (#FFF7E8) ========== -->
   <header class="header" id="header">
     <div class="header__container">
-      <a href="#inicio" class="header__logo" aria-label="Casa do Norte Sabor da Roça — voltar ao início">
+      <a href="#inicio" class="header__logo" aria-label="Casa do Norte Sabor da Roça, voltar ao início">
         <span class="header__logo-marca" aria-hidden="true">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 3v18"/>
@@ -254,7 +250,7 @@
         </span>
         <span class="header__logo-textos">
           <span class="header__logo-nome">Sabor da Roça</span>
-          <span class="header__logo-sub">Casa do Norte • Rio Pequeno</span>
+          <span class="header__logo-sub">Casa do Norte, Rio Pequeno</span>
         </span>
       </a>
 
@@ -288,7 +284,7 @@
           <div class="hero__meta">
             <p class="hero__status" id="status-aberto" role="status">
               <span class="hero__status-bolinha" aria-hidden="true"></span>
-              <span id="status-aberto-texto">Seg a Sáb 09h–21h • Dom 09h–14h</span>
+              <span id="status-aberto-texto">Seg a sáb, 09h às 21h. Dom, 09h às 14h</span>
             </p>
             <span class="hero__bairro">
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -296,7 +292,7 @@
             </span>
           </div>
 
-          <h1 class="hero__titulo">Sabor da Roça: sua Casa do Norte <span class="hero__titulo-grifo">a granel</span> no Rio Pequeno</h1>
+          <h1 class="hero__titulo">Sabor da Roça: sua Casa do Norte a granel no Rio Pequeno</h1>
 
           <p class="hero__subtitulo">Queijos, pertences para feijoada, temperos, grãos e produtos nordestinos pesados na hora.</p>
 
@@ -313,7 +309,7 @@
 
           <p class="hero__aviso-retirada">
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l2-5h14l2 5"/><path d="M3 9h18v11a1 1 0 01-1 1H4a1 1 0 01-1-1V9z"/><path d="M9 21v-7h6v7"/></svg>
-            <span><strong>Somente retirada no balcão</strong> (não fazemos entregas) • R. Barone Mercadante, 60</span>
+            <span><strong>Somente retirada no balcão</strong> (não fazemos entregas), na R. Barone Mercadante, 60.</span>
           </p>
         </div>
 
@@ -331,41 +327,41 @@
         <ul class="diferenciais__grid">
           <li class="diferencial-item">
             <span class="diferencial-item__icone" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M4 8h16"/><path d="M5 8l-2 6h6l-2-6z"/><path d="M19 8l-2 6h6l-2-6z"/><path d="M8 21h8"/></svg>
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M4 8h16"/><path d="M5 8l-2 6h6l-2-6z"/><path d="M19 8l-2 6h6l-2-6z"/><path d="M8 21h8"/></svg>
             </span>
             <div class="diferencial-item__texto">
-              <h2 class="diferencial-item__titulo">Compra a granel no peso que precisar</h2>
-              <p class="diferencial-item__desc">De pequenas porções até o abastecimento da semana, tudo pesado na hora.</p>
+              <h2 class="diferencial-item__titulo">Pesado na hora, sem mínimo</h2>
+              <p class="diferencial-item__desc">De pequenas porções de tempero até compras maiores de farinhas e grãos.</p>
             </div>
           </li>
 
           <li class="diferencial-item">
             <span class="diferencial-item__icone" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l2-5h14l2 5"/><path d="M3 9h18v11a1 1 0 01-1 1H4a1 1 0 01-1-1V9z"/><path d="M9 21v-7h6v7"/></svg>
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a14 14 0 010 18"/><path d="M12 3a14 14 0 000 18"/><path d="M3 12h18"/></svg>
             </span>
             <div class="diferencial-item__texto">
-              <h2 class="diferencial-item__titulo">Retirada rápida no balcão</h2>
-              <p class="diferencial-item__desc">Atendimento direto na loja, sem espera e sem taxa de entrega.</p>
+              <h2 class="diferencial-item__titulo">Variedade do Norte e Nordeste</h2>
+              <p class="diferencial-item__desc">Queijos, carnes salgadas, farinhas, temperos, doces típicos e mercearia.</p>
             </div>
           </li>
 
           <li class="diferencial-item">
             <span class="diferencial-item__icone" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a14 14 0 010 18"/><path d="M12 3a14 14 0 000 18"/><path d="M3 12h18"/></svg>
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
             </span>
             <div class="diferencial-item__texto">
-              <h2 class="diferencial-item__titulo">Variedade direto do Norte e Nordeste</h2>
-              <p class="diferencial-item__desc">Queijos, carnes salgadas, farinhas, temperos, doces e mercearia completa.</p>
+              <h2 class="diferencial-item__titulo">Consulta rápida no WhatsApp</h2>
+              <p class="diferencial-item__desc">Confirme o que chegou hoje e peça para deixar separado antes de passar aqui.</p>
             </div>
           </li>
 
           <li class="diferencial-item">
             <span class="diferencial-item__icone" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
             </span>
             <div class="diferencial-item__texto">
-              <h2 class="diferencial-item__titulo">Tire dúvidas e consulte itens pelo WhatsApp</h2>
-              <p class="diferencial-item__desc">Confirme o que tem hoje e peça para separar antes de passar aqui.</p>
+              <h2 class="diferencial-item__titulo">PIX, cartões e vales</h2>
+              <p class="diferencial-item__desc">Aceitamos PIX, crédito, débito, vale-alimentação, vale-refeição e dinheiro.</p>
             </div>
           </li>
         </ul>
@@ -376,9 +372,8 @@
     <section class="produtos" id="produtos">
       <div class="secao__container">
         <div class="secao__cabecalho">
-          <p class="secao__etiqueta">O que você encontra na loja</p>
-          <h2 class="secao__titulo">Variedade organizada para o seu dia a dia</h2>
-          <p class="secao__subtitulo">Escolha no peso que precisar e leve na hora. Clique na categoria para consultar disponibilidade no WhatsApp antes de passar no balcão.</p>
+          <h2 class="secao__titulo">O que tem no balcão</h2>
+          <p class="secao__subtitulo">Escolha na quantidade certa e leve na hora. Se quiser confirmar o que tem hoje, clique na categoria para perguntar no WhatsApp.</p>
         </div>
 
         <div class="categorias__grid">
@@ -387,20 +382,20 @@
           <article class="categoria-card">
             <div class="categoria-card__topo">
               <span class="categoria-card__icone" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l10-7 8 4v9a1 1 0 01-1 1H4a1 1 0 01-1-1v-6z"/><path d="M3 12h18"/><circle cx="9" cy="15.5" r="1"/><circle cx="15" cy="15" r="1.2"/></svg>
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l10-7 8 4v9a1 1 0 01-1 1H4a1 1 0 01-1-1v-6z"/><path d="M3 12h18"/><circle cx="9" cy="15.5" r="1"/><circle cx="15" cy="15" r="1.2"/></svg>
               </span>
               <span class="categoria-card__tag">Balcão refrigerado</span>
             </div>
             <h3 class="categoria-card__titulo">Queijos e Frios</h3>
-            <p class="categoria-card__itens">Queijos variados inteiros ou fracionados na hora, manteiga de garrafa e itens de balcão bem conservados.</p>
+            <p class="categoria-card__itens">Queijos inteiros ou fracionados na hora, manteiga de garrafa e frios bem conservados.</p>
             <ul class="categoria-card__lista">
               <li>Queijo coalho</li>
               <li>Minas fresco</li>
               <li>Manteiga de garrafa</li>
             </ul>
-            <a href="https://wa.me/5511921347467?text=Ol%C3%A1!%20Vi%20a%20categoria%20Queijos%20e%20Frios%20no%20site%20da%20Sabor%20da%20Ro%C3%A7a%20e%20gostaria%20de%20consultar%20disponibilidade%20para%20retirada%20no%20balc%C3%A3o." target="_blank" rel="noopener noreferrer" class="categoria-card__link">
-              <span>Consultar no WhatsApp</span>
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+            <a href="https://wa.me/5511921347467?text=Ol%C3%A1!%20Vi%20a%20categoria%20Queijos%20e%20Frios%20no%20site%20da%20Sabor%20da%20Ro%C3%A7a%20e%20gostaria%20de%20consultar%20disponibilidade%20para%20retirada%20no%20balc%C3%A3o." target="_blank" rel="noopener noreferrer" class="categoria-card__link" aria-label="Consultar Queijos e Frios no WhatsApp">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              <span>Consultar queijos</span>
             </a>
           </article>
 
@@ -408,41 +403,41 @@
           <article class="categoria-card">
             <div class="categoria-card__topo">
               <span class="categoria-card__icone" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16v3a6 6 0 01-6 6h-4a6 6 0 01-6-6v-3z"/><path d="M2 11h20"/><path d="M9 7c0-1.2 1-1.8 1-3"/><path d="M14 7c0-1.2 1-1.8 1-3"/></svg>
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16v3a6 6 0 01-6 6h-4a6 6 0 01-6-6v-3z"/><path d="M2 11h20"/><path d="M9 7c0-1.2 1-1.8 1-3"/><path d="M14 7c0-1.2 1-1.8 1-3"/></svg>
               </span>
               <span class="categoria-card__tag">Por peso</span>
             </div>
             <h3 class="categoria-card__titulo">Pertences para Feijoada</h3>
-            <p class="categoria-card__itens">Carnes salgadas selecionadas e acompanhamentos no peso certo para montar uma feijoada completa e farta.</p>
+            <p class="categoria-card__itens">Carnes salgadas selecionadas e cortes no peso certo para montar uma feijoada caprichada.</p>
             <ul class="categoria-card__lista">
               <li>Carne seca</li>
               <li>Charque</li>
               <li>Carnes salgadas</li>
             </ul>
-            <a href="https://wa.me/5511921347467?text=Ol%C3%A1!%20Vi%20a%20categoria%20Pertences%20para%20Feijoada%20no%20site%20da%20Sabor%20da%20Ro%C3%A7a%20e%20gostaria%20de%20consultar%20disponibilidade%20para%20retirada%20no%20balc%C3%A3o." target="_blank" rel="noopener noreferrer" class="categoria-card__link">
-              <span>Consultar no WhatsApp</span>
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+            <a href="https://wa.me/5511921347467?text=Ol%C3%A1!%20Vi%20a%20categoria%20Pertences%20para%20Feijoada%20no%20site%20da%20Sabor%20da%20Ro%C3%A7a%20e%20gostaria%20de%20consultar%20disponibilidade%20para%20retirada%20no%20balc%C3%A3o." target="_blank" rel="noopener noreferrer" class="categoria-card__link" aria-label="Consultar Pertences para Feijoada no WhatsApp">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              <span>Consultar carnes e cortes</span>
             </a>
           </article>
 
-          <!-- CARD CATEGORIA 3: Temperos e Especiarias a Granel (edite título, descrição, itens ou link abaixo) -->
+          <!-- CARD CATEGORIA 3: Temperos e Especiarias (edite título, descrição, itens ou link abaixo) -->
           <article class="categoria-card">
             <div class="categoria-card__topo">
               <span class="categoria-card__icone" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 014 13c0-5 7-10 15-10 0 8-3 17-8 17z"/><path d="M4 20l6-6"/></svg>
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 014 13c0-5 7-10 15-10 0 8-3 17-8 17z"/><path d="M4 20l6-6"/></svg>
               </span>
               <span class="categoria-card__tag">A granel</span>
             </div>
-            <h3 class="categoria-card__titulo">Temperos e Especiarias a Granel</h3>
-            <p class="categoria-card__itens">Temperos secos, ervas aromáticas, pimentas e condimentos pesados na hora em qualquer quantidade.</p>
+            <h3 class="categoria-card__titulo">Temperos e Especiarias</h3>
+            <p class="categoria-card__itens">Temperos secos, ervas, pimentas e condimentos pesados na hora, na medida da sua receita.</p>
             <ul class="categoria-card__lista">
               <li>Páprica e colorau</li>
               <li>Açafrão e louro</li>
               <li>Pimentas e ervas</li>
             </ul>
-            <a href="https://wa.me/5511921347467?text=Ol%C3%A1!%20Vi%20a%20categoria%20Temperos%20e%20Especiarias%20a%20Granel%20no%20site%20da%20Sabor%20da%20Ro%C3%A7a%20e%20gostaria%20de%20consultar%20disponibilidade%20para%20retirada%20no%20balc%C3%A3o." target="_blank" rel="noopener noreferrer" class="categoria-card__link">
-              <span>Consultar no WhatsApp</span>
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+            <a href="https://wa.me/5511921347467?text=Ol%C3%A1!%20Vi%20a%20categoria%20Temperos%20e%20Especiarias%20a%20Granel%20no%20site%20da%20Sabor%20da%20Ro%C3%A7a%20e%20gostaria%20de%20consultar%20disponibilidade%20para%20retirada%20no%20balc%C3%A3o." target="_blank" rel="noopener noreferrer" class="categoria-card__link" aria-label="Consultar Temperos e Especiarias no WhatsApp">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              <span>Consultar temperos</span>
             </a>
           </article>
 
@@ -450,20 +445,20 @@
           <article class="categoria-card">
             <div class="categoria-card__topo">
               <span class="categoria-card__icone" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M12 8c-3 0-5-2-5-4.5 3 0 5 2 5 4.5z"/><path d="M12 8c3 0 5-2 5-4.5-3 0-5 2-5 4.5z"/><path d="M12 14c-3 0-5.5-2-5.5-4.5 3 0 5.5 2 5.5 4.5z"/><path d="M12 14c3 0 5.5-2 5.5-4.5-3 0-5.5 2-5.5 4.5z"/></svg>
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M12 8c-3 0-5-2-5-4.5 3 0 5 2 5 4.5z"/><path d="M12 8c3 0 5-2 5-4.5-3 0-5 2-5 4.5z"/><path d="M12 14c-3 0-5.5-2-5.5-4.5 3 0 5.5 2 5.5 4.5z"/><path d="M12 14c3 0 5.5-2 5.5-4.5-3 0-5.5 2-5.5 4.5z"/></svg>
               </span>
               <span class="categoria-card__tag">A granel</span>
             </div>
             <h3 class="categoria-card__titulo">Grãos, Farinhas e Cereais</h3>
-            <p class="categoria-card__itens">Feijões variados, farinhas fresquinhas de mandioca e milho, polvilho e cereais selecionados por peso.</p>
+            <p class="categoria-card__itens">Feijões variados, farinhas de mandioca e milho, polvilho e cereais selecionados por peso.</p>
             <ul class="categoria-card__lista">
               <li>Farinha de mandioca</li>
               <li>Feijões e milho</li>
               <li>Polvilho e farinha biju</li>
             </ul>
-            <a href="https://wa.me/5511921347467?text=Ol%C3%A1!%20Vi%20a%20categoria%20Gr%C3%A3os%2C%20Farinhas%20e%20Cereais%20no%20site%20da%20Sabor%20da%20Ro%C3%A7a%20e%20gostaria%20de%20consultar%20disponibilidade%20para%20retirada%20no%20balc%C3%A3o." target="_blank" rel="noopener noreferrer" class="categoria-card__link">
-              <span>Consultar no WhatsApp</span>
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+            <a href="https://wa.me/5511921347467?text=Ol%C3%A1!%20Vi%20a%20categoria%20Gr%C3%A3os%2C%20Farinhas%20e%20Cereais%20no%20site%20da%20Sabor%20da%20Ro%C3%A7a%20e%20gostaria%20de%20consultar%20disponibilidade%20para%20retirada%20no%20balc%C3%A3o." target="_blank" rel="noopener noreferrer" class="categoria-card__link" aria-label="Consultar Grãos, Farinhas e Cereais no WhatsApp">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              <span>Consultar grãos e farinhas</span>
             </a>
           </article>
 
@@ -471,20 +466,20 @@
           <article class="categoria-card">
             <div class="categoria-card__topo">
               <span class="categoria-card__icone" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3"/><path d="M12 19v3"/><path d="M4.93 4.93l2.12 2.12"/><path d="M16.95 16.95l2.12 2.12"/><path d="M2 12h3"/><path d="M19 12h3"/><path d="M4.93 19.07l2.12-2.12"/><path d="M16.95 7.05l2.12-2.12"/></svg>
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3"/><path d="M12 19v3"/><path d="M4.93 4.93l2.12 2.12"/><path d="M16.95 16.95l2.12 2.12"/><path d="M2 12h3"/><path d="M19 12h3"/><path d="M4.93 19.07l2.12-2.12"/><path d="M16.95 7.05l2.12-2.12"/></svg>
               </span>
               <span class="categoria-card__tag">Típicos</span>
             </div>
             <h3 class="categoria-card__titulo">Produtos Nordestinos</h3>
-            <p class="categoria-card__itens">Sabores tradicionais direto do Norte e Nordeste para manter a receita de família com gosto de verdade.</p>
+            <p class="categoria-card__itens">Sabores tradicionais do Norte e Nordeste para manter a receita de família com gosto de verdade.</p>
             <ul class="categoria-card__lista">
               <li>Tapioca e flocão</li>
               <li>Carne de sol</li>
-              <li>Azeite de dendê e castanhas</li>
+              <li>Dendê e castanhas</li>
             </ul>
-            <a href="https://wa.me/5511921347467?text=Ol%C3%A1!%20Vi%20a%20categoria%20Produtos%20Nordestinos%20no%20site%20da%20Sabor%20da%20Ro%C3%A7a%20e%20gostaria%20de%20consultar%20disponibilidade%20para%20retirada%20no%20balc%C3%A3o." target="_blank" rel="noopener noreferrer" class="categoria-card__link">
-              <span>Consultar no WhatsApp</span>
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+            <a href="https://wa.me/5511921347467?text=Ol%C3%A1!%20Vi%20a%20categoria%20Produtos%20Nordestinos%20no%20site%20da%20Sabor%20da%20Ro%C3%A7a%20e%20gostaria%20de%20consultar%20disponibilidade%20para%20retirada%20no%20balc%C3%A3o." target="_blank" rel="noopener noreferrer" class="categoria-card__link" aria-label="Consultar Produtos Nordestinos no WhatsApp">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              <span>Consultar itens nordestinos</span>
             </a>
           </article>
 
@@ -492,20 +487,20 @@
           <article class="categoria-card">
             <div class="categoria-card__topo">
               <span class="categoria-card__icone" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10"/><path d="M8 4v2.5A2.5 2.5 0 006 9v9a3 3 0 003 3h6a3 3 0 003-3V9a2.5 2.5 0 00-2-2.5V4"/><path d="M6 12h12"/></svg>
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10"/><path d="M8 4v2.5A2.5 2.5 0 006 9v9a3 3 0 003 3h6a3 3 0 003-3V9a2.5 2.5 0 00-2-2.5V4"/><path d="M6 12h12"/></svg>
               </span>
               <span class="categoria-card__tag">Mercearia</span>
             </div>
             <h3 class="categoria-card__titulo">Doces e Mercearia</h3>
-            <p class="categoria-card__itens">Doces típicos em pote e barra, molhos de pimenta, mel, conservas, biscoitos e complementos do dia a dia.</p>
+            <p class="categoria-card__itens">Doces típicos em pote e barra, molhos de pimenta, mel, conservas e biscoitos do dia a dia.</p>
             <ul class="categoria-card__lista">
               <li>Rapadura e bananada</li>
               <li>Doce de leite e cocada</li>
               <li>Mel, molhos e conservas</li>
             </ul>
-            <a href="https://wa.me/5511921347467?text=Ol%C3%A1!%20Vi%20a%20categoria%20Doces%20e%20Mercearia%20no%20site%20da%20Sabor%20da%20Ro%C3%A7a%20e%20gostaria%20de%20consultar%20disponibilidade%20para%20retirada%20no%20balc%C3%A3o." target="_blank" rel="noopener noreferrer" class="categoria-card__link">
-              <span>Consultar no WhatsApp</span>
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+            <a href="https://wa.me/5511921347467?text=Ol%C3%A1!%20Vi%20a%20categoria%20Doces%20e%20Mercearia%20no%20site%20da%20Sabor%20da%20Ro%C3%A7a%20e%20gostaria%20de%20consultar%20disponibilidade%20para%20retirada%20no%20balc%C3%A3o." target="_blank" rel="noopener noreferrer" class="categoria-card__link" aria-label="Consultar Doces e Mercearia no WhatsApp">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              <span>Consultar doces e mercearia</span>
             </a>
           </article>
 
@@ -514,10 +509,10 @@
         <div class="produtos__faixa-cta">
           <div class="produtos__faixa-texto">
             <strong>Procurando algum item específico?</strong>
-            <p>Nosso estoque gira todo dia. Confirme pelo WhatsApp e passe no balcão para retirar sem perder viagem.</p>
+            <p>Nosso estoque gira todo dia. Mande uma mensagem para confirmar se tem hoje antes de vir.</p>
           </div>
           <a href="https://wa.me/5511921347467?text=Ol%C3%A1!%20Gostaria%20de%20confirmar%20se%20voc%C3%AAs%20t%C3%AAm%20alguns%20itens%20dispon%C3%ADveis%20hoje%20para%20retirada%20no%20balc%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn btn--primario">
-            Consultar itens no WhatsApp
+            Consultar no WhatsApp
           </a>
         </div>
       </div>
@@ -528,15 +523,14 @@
       <div class="secao__container">
         <div class="loja__grid">
           <div class="loja__conteudo">
-            <p class="secao__etiqueta secao__etiqueta--esquerda">A loja por dentro</p>
-            <h2 class="secao__titulo secao__titulo--esquerda">Casa do Norte de bairro, organizada e cheia de variedade</h2>
-            <p class="loja__paragrafo">Aqui na <strong>Casa do Norte Sabor da Roça</strong>, no Rio Pequeno, a ideia é simples: você entra, vê tudo de perto em potes transparentes e identificados, sente o aroma dos temperos e escolhe a quantidade exata que precisa levar para casa.</p>
-            <p class="loja__paragrafo">Seja para garantir o tempero da semana, montar a feijoada de sábado ou matar a saudade de uma boa farinha nordestina, nosso atendimento é direto no balcão — rápido, organizado e sem complicação.</p>
+            <h2 class="secao__titulo secao__titulo--esquerda">Nossa loja no Rio Pequeno</h2>
+            <p class="loja__paragrafo">Na <strong>Casa do Norte Sabor da Roça</strong>, você vê tudo de perto em potes transparentes e identificados, sente o cheiro dos temperos e escolhe só a quantidade que vai usar em casa.</p>
+            <p class="loja__paragrafo">Dá para passar rápido pelo tempero da semana, montar a feijoada de sábado ou levar aquela farinha nordestina fresquinha, tudo pesado na hora no balcão.</p>
 
             <ul class="loja__lista">
               <li>
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Dispensers identificados com preço por peso e validade</span>
+                <span>Potes identificados com preço por peso e validade</span>
               </li>
               <li>
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
@@ -544,14 +538,14 @@
               </li>
               <li>
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Somente retirada no balcão — separamos seu pedido pelo WhatsApp</span>
+                <span>Separamos seu pedido pelo WhatsApp para agilizar na chegada</span>
               </li>
             </ul>
 
             <div class="loja__acoes">
               <a href="https://www.instagram.com/saboor_da_roca/" target="_blank" rel="noopener noreferrer" class="btn btn--secundario">
                 <svg class="btn__icone" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-                Ver novidades no Instagram
+                Seguir no Instagram
               </a>
             </div>
           </div>
@@ -631,7 +625,7 @@
         </div>
 
         <div class="avaliacoes__grid">
-          <article class="avaliacao-card">
+          <article class="avaliacao-card avaliacao-card--destaque">
             <div class="avaliacao-card__estrelas" aria-label="Avaliação 5 de 5 estrelas">
               <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
               <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
@@ -657,15 +651,15 @@
               <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
             </div>
             <blockquote class="avaliacao-card__texto">
-              “Ótimos preços.”
+              “Ótimo atendimento e ótimos preços, muito bom!!”
             </blockquote>
             <footer class="avaliacao-card__autor">
-              <strong class="avaliacao-card__nome">Luciano Lopes Souza</strong>
+              <strong class="avaliacao-card__nome">Lili Alves</strong>
               <span class="avaliacao-card__origem">Avaliação verificada no Google</span>
             </footer>
           </article>
 
-          <article class="avaliacao-card">
+          <article class="avaliacao-card avaliacao-card--curto">
             <div class="avaliacao-card__estrelas" aria-label="Avaliação 5 de 5 estrelas">
               <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
               <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
@@ -674,10 +668,10 @@
               <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
             </div>
             <blockquote class="avaliacao-card__texto">
-              “Ótimo atendimento e ótimos preços, muito bom!!”
+              “Ótimos preços.”
             </blockquote>
             <footer class="avaliacao-card__autor">
-              <strong class="avaliacao-card__nome">Lili Alves</strong>
+              <strong class="avaliacao-card__nome">Luciano Lopes Souza</strong>
               <span class="avaliacao-card__origem">Avaliação verificada no Google</span>
             </footer>
           </article>
@@ -685,28 +679,27 @@
 
         <div class="avaliacoes__acoes">
           <a href="https://maps.app.goo.gl/DxqLyrvYUpD4UkJU8" target="_blank" rel="noopener noreferrer" class="btn btn--claro-escuro">
-            Ver avaliações no Google Maps
+            Ver no Google Maps
           </a>
           <a href="https://g.page/r/CR5E3ALJFU8PEBM/review" target="_blank" rel="noopener noreferrer" class="btn btn--dourado">
             <svg class="btn__icone" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            Avaliar a loja no Google
+            Avaliar no Google
           </a>
         </div>
       </div>
     </section>
 
-    <!-- ========== 7. DÚVIDAS FREQUENTES — FAQ (#FFF7E8) ========== -->
+    <!-- ========== 7. DÚVIDAS FREQUENTES: FAQ (#FFF7E8) ========== -->
     <section class="faq" id="duvidas">
       <div class="secao__container">
         <div class="faq__grid">
           <div class="faq__intro">
-            <p class="secao__etiqueta secao__etiqueta--esquerda">Tire suas dúvidas</p>
             <h2 class="secao__titulo secao__titulo--esquerda">Dúvidas frequentes</h2>
-            <p class="faq__desc">Informações rápidas sobre compra a granel, formas de pagamento, horários e como funciona nossa retirada no balcão.</p>
+            <p class="faq__desc">Respostas diretas sobre compra a granel, pagamentos, horários e atendimento na loja.</p>
 
             <div class="faq__atalho">
-              <h3 class="faq__atalho-titulo">Quer confirmar se tem um item hoje?</h3>
-              <p class="faq__atalho-texto">Mande uma mensagem rápida no WhatsApp. Respondemos com a disponibilidade e deixamos separado para você retirar no balcão.</p>
+              <h3 class="faq__atalho-titulo">Quer confirmar um item antes de vir?</h3>
+              <p class="faq__atalho-texto">Mande uma mensagem no WhatsApp. A gente confere na hora e já deixa separado para você.</p>
               <a href="https://wa.me/5511921347467?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20produtos%20na%20Casa%20do%20Norte%20Sabor%20da%20Ro%C3%A7a." target="_blank" rel="noopener noreferrer" class="btn btn--primario btn--bloco">
                 <svg class="btn__icone" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
                 Perguntar no WhatsApp
@@ -718,35 +711,35 @@
             <details class="faq__item" open>
               <summary class="faq__pergunta">Vocês fazem entrega ou é só retirada no balcão?</summary>
               <div class="faq__resposta">
-                <p>Trabalhamos <strong>somente com retirada no balcão</strong> — no momento não fazemos entregas. Você pode mandar mensagem no WhatsApp antes de vir para confirmar a disponibilidade dos itens e pedir para deixarmos tudo separado.</p>
+                <p>Trabalhamos <strong>somente com retirada no balcão</strong>, no momento não fazemos entregas. Você pode mandar mensagem no WhatsApp antes de vir para confirmar os itens e pedir para deixar tudo separado.</p>
               </div>
             </details>
 
             <details class="faq__item">
               <summary class="faq__pergunta">Posso comprar a granel em pequenas quantidades?</summary>
               <div class="faq__resposta">
-                <p>Pode sim! Você escolhe exatamente a quantidade que precisar — de pequenas porções de temperos e especiarias até pacotes maiores de farinhas e grãos — e pesamos tudo na hora no balcão.</p>
+                <p>Pode sim! Você escolhe exatamente a quantidade que precisar, de pequenas porções de temperos e especiarias até pacotes maiores de farinhas e grãos. Pesamos tudo na hora no balcão.</p>
               </div>
             </details>
 
             <details class="faq__item">
               <summary class="faq__pergunta">Quais formas de pagamento vocês aceitam?</summary>
               <div class="faq__resposta">
-                <p>Aceitamos PIX, cartão de crédito e débito, vale-alimentação/refeição e dinheiro diretamente no balcão.</p>
+                <p>Aceitamos PIX, cartão de crédito e débito, vale-alimentação, vale-refeição e dinheiro direto no caixa.</p>
               </div>
             </details>
 
             <details class="faq__item">
               <summary class="faq__pergunta">Qual é o horário de funcionamento e o endereço da loja?</summary>
               <div class="faq__resposta">
-                <p>Funcionamos de <strong>segunda a sábado, das 09h às 21h</strong>, e aos <strong>domingos, das 09h às 14h</strong>, na R. Barone Mercadante, 60 — Rio Pequeno, São Paulo/SP, CEP 05399-010.</p>
+                <p>Funcionamos de <strong>segunda a sábado, das 09h às 21h</strong>, e aos <strong>domingos, das 09h às 14h</strong>, na R. Barone Mercadante, 60, Rio Pequeno, São Paulo/SP, CEP 05399-010.</p>
               </div>
             </details>
 
             <details class="faq__item">
               <summary class="faq__pergunta">Posso confirmar pelo WhatsApp o que tem disponível hoje?</summary>
               <div class="faq__resposta">
-                <p>Com certeza! É só chamar no WhatsApp <strong>(11) 92134-7467</strong> perguntando pelos produtos que procura. Confirmamos na hora para você passar na loja com tranquilidade.</p>
+                <p>Com certeza! É só chamar no WhatsApp <strong>(11) 92134-7467</strong> perguntando pelos produtos que procura. Confirmamos na hora para você vir com tranquilidade.</p>
               </div>
             </details>
           </div>
@@ -759,20 +752,19 @@
       <div class="secao__container">
         <div class="localizacao__grid">
           <div class="localizacao__info">
-            <p class="secao__etiqueta secao__etiqueta--esquerda">Venha nos visitar</p>
             <h2 class="secao__titulo secao__titulo--esquerda">Onde estamos e horários</h2>
 
             <div class="localizacao__card">
               <p class="localizacao__destaque-retirada">
                 <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l2-5h14l2 5"/><path d="M3 9h18v11a1 1 0 01-1 1H4a1 1 0 01-1-1V9z"/><path d="M9 21v-7h6v7"/></svg>
-                <span>Retirada no balcão • Não fazemos entregas</span>
+                <span>Somente retirada no balcão, sem entregas</span>
               </p>
 
               <div class="localizacao__bloco">
                 <h3 class="localizacao__subtitulo">Endereço</h3>
                 <address class="localizacao__endereco">
                   R. Barone Mercadante, 60<br>
-                  Rio Pequeno, São Paulo - SP<br>
+                  Rio Pequeno, São Paulo/SP<br>
                   CEP 05399-010
                 </address>
               </div>
@@ -795,29 +787,43 @@
               </div>
 
               <div class="localizacao__bloco">
-                <h3 class="localizacao__subtitulo">Pagamentos no balcão</h3>
-                <p class="localizacao__pagamentos">PIX, cartão de crédito e débito, vale-alimentação/refeição e dinheiro.</p>
+                <h3 class="localizacao__subtitulo">Pagamentos</h3>
+                <p class="localizacao__pagamentos">PIX, cartão de crédito e débito, vale-alimentação, vale-refeição e dinheiro.</p>
               </div>
 
               <div class="localizacao__botoes">
                 <a href="https://maps.app.goo.gl/DxqLyrvYUpD4UkJU8" target="_blank" rel="noopener noreferrer" class="btn btn--verde">
                   <svg class="btn__icone" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
-                  Abrir rota no Google Maps
+                  Abrir no Maps
                 </a>
                 <a href="https://wa.me/5511921347467?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Casa%20do%20Norte%20Sabor%20da%20Ro%C3%A7a%20e%20quero%20tirar%20uma%20d%C3%BAvida%20antes%20de%20passar%20na%20loja." target="_blank" rel="noopener noreferrer" class="btn btn--primario">
                   <svg class="btn__icone" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-                  Chamar no WhatsApp
+                  WhatsApp
                 </a>
               </div>
             </div>
           </div>
 
           <div class="localizacao__mapa">
+            <div class="localizacao__mapa-fallback">
+              <span class="localizacao__mapa-icone" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <strong class="localizacao__mapa-titulo">Casa do Norte Sabor da Roça</strong>
+              <p class="localizacao__mapa-endereco">
+                R. Barone Mercadante, 60<br>
+                Rio Pequeno, São Paulo/SP, CEP 05399-010
+              </p>
+              <a href="https://maps.app.goo.gl/DxqLyrvYUpD4UkJU8" target="_blank" rel="noopener noreferrer" class="btn btn--secundario">
+                Abrir no Google Maps
+              </a>
+            </div>
             <iframe
-              title="Mapa de localização da Casa do Norte Sabor da Roça — R. Barone Mercadante, 60 - Rio Pequeno, São Paulo - SP"
+              title="Mapa de localização da Casa do Norte Sabor da Roça, R. Barone Mercadante, 60, Rio Pequeno, São Paulo/SP"
               src="https://www.google.com/maps?q=R.+Barone+Mercadante,+60+-+Rio+Pequeno,+S%C3%A3o+Paulo+-+SP,+05399-010&output=embed"
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"
+              onload="this.classList.add('is-loaded')"
               allowfullscreen>
             </iframe>
           </div>
@@ -835,7 +841,7 @@
           <a href="#inicio" class="footer__logo">
             <span class="footer__logo-nome">Casa do Norte Sabor da Roça</span>
           </a>
-          <p class="footer__resumo">Casa do Norte de bairro no Rio Pequeno. Compra a granel no peso que precisar, com variedade do Norte e Nordeste e retirada rápida no balcão.</p>
+          <p class="footer__resumo">Casa do Norte no Rio Pequeno com temperos, farinhas, grãos, queijos e produtos do Norte e Nordeste pesados na hora.</p>
         </div>
 
         <nav class="footer__col" aria-label="Navegação do rodapé">
@@ -863,7 +869,8 @@
               </a>
             </li>
             <li class="footer__endereco">
-              R. Barone Mercadante, 60 — Rio Pequeno, São Paulo/SP, 05399-010
+              R. Barone Mercadante, 60<br>
+              Rio Pequeno, São Paulo/SP, 05399-010
             </li>
           </ul>
         </div>
