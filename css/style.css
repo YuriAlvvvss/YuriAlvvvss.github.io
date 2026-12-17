@@ -1788,16 +1788,23 @@ img.imagem--indisponivel {
 
   .avaliacao-card--destaque {
     grid-row: span 2;
-    padding: 1.85rem 1.85rem 1.5rem;
+    justify-content: center;
+    padding: 2rem 2.15rem;
   }
 
   .avaliacao-card--destaque .avaliacao-card__estrelas {
-    margin-bottom: 1.1rem;
+    margin-bottom: 1.15rem;
   }
 
   .avaliacao-card--destaque .avaliacao-card__texto {
-    font-size: 1.24rem;
-    line-height: 1.56;
+    font-size: 1.38rem;
+    line-height: 1.5;
+    margin-bottom: 1.45rem;
+  }
+
+  .avaliacao-card--destaque .avaliacao-card__autor {
+    margin-top: 0;
+    padding-top: 1rem;
   }
 
   .avaliacao-card:not(.avaliacao-card--destaque) {
