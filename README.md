@@ -32,7 +32,7 @@ Este projeto não inclui e-commerce, login, backend, banco de dados ou checkout.
 - Horário de funcionamento:
   - Segunda a sábado: 09:00 às 21:00
   - Domingo: 09:00 às 14:00
-- Formas de pagamento: PIX, cartão de crédito/débito, vale-alimentação/refeição e dinheiro
+- Formas de pagamento: Pix, cartão de crédito, cartão de débito e dinheiro
 - Retirada: no balcão, mediante pedido pelo WhatsApp
 
 ## Objetivo do site
