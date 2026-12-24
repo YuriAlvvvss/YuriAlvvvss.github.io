@@ -4,7 +4,7 @@
   <!-- Privacidade: só Simple Analytics (anônimo, sem cookies). Sem Google Analytics. -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Queijo coalho, carne seca e temperos a granel no Rio Pequeno. Retirada na Rua Barone Mercadante, 60. Segunda a sábado, das 9h às 21h. Domingo, das 9h às 14h.">
+  <meta name="description" content="Queijo coalho, carne seca e temperos a granel no Rio Pequeno. Retirada na Rua Barone Mercadante, 60. Seg a sex, 9h–13h30 e 15h–21h. Sáb, 9h–21h. Dom, 9h–14h.">
   <meta name="author" content="Casa do Norte Sabor da Roça">
   <meta name="theme-color" content="#374001">
   <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -63,7 +63,7 @@
     .header{position:sticky;top:0;z-index:100;background-color:var(--cor-papel);color:var(--cor-texto);border-bottom:1px solid rgba(90,25,3,.12);box-shadow:0 2px 12px rgba(90,25,3,.05)}
     .header__container{display:flex;align-items:center;justify-content:space-between;max-width:1160px;margin:0 auto;padding:0 1.25rem;min-height:var(--header-altura);gap:1rem}
     .header__logo{display:inline-flex;align-items:center;gap:.7rem;line-height:1.15;flex-shrink:0}
-    .header__logo-marca{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:10px;background-color:var(--cor-verde);color:var(--cor-dourado);flex-shrink:0}
+    .header__logo-marca{width:36px;height:40px;object-fit:cover;object-position:50% 44%;border-radius:8px;flex-shrink:0}
     .header__logo-textos{display:flex;flex-direction:column}
     .header__logo-nome{font-family:var(--fonte-titulo);font-size:1.25rem;font-weight:800;color:var(--cor-texto);letter-spacing:-.02em}
     .header__logo-sub{font-size:.75rem;font-weight:600;color:var(--cor-verde)}
@@ -94,6 +94,7 @@
       .hero__marca-card img{border-radius:16px}
     }
     @media (min-width:1024px){
+      .header__logo-marca{width:46px;height:52px}
       .hero{padding:2rem 0 2.4rem}
       .hero__container{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:2.5rem}
       .hero__marca-card{width:min(100%,330px)}
@@ -135,7 +136,19 @@
       "openingHoursSpecification": [
         {
           "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "09:00",
+          "closes": "13:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "15:00",
+          "closes": "21:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
           "opens": "09:00",
           "closes": "21:00"
         },
@@ -169,7 +182,7 @@
           "name": "Qual é o horário de funcionamento?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A Sabor da Roça abre de segunda a sábado, das 9h às 21h, e aos domingos, das 9h às 14h."
+            "text": "De segunda a sexta, abrimos das 9h às 13h30 e das 15h às 21h, com pausa para almoço das 13h30 às 15h. Aos sábados, abrimos das 9h às 21h sem intervalo e, aos domingos, das 9h às 14h."
           }
         },
         {
@@ -200,7 +213,7 @@
     }
   </script>
 
-  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/style.css?v=13">
 
   <noscript>
     <style>
@@ -217,16 +230,7 @@
   <header class="header" id="header">
     <div class="header__container">
       <a href="#inicio" class="header__logo" aria-label="Casa do Norte Sabor da Roça, voltar ao início">
-        <span class="header__logo-marca" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 3v18"/>
-            <path d="M12 7c-2.8 0-5-1.8-5-4 2.8 0 5 1.8 5 4z"/>
-            <path d="M12 7c2.8 0 5-1.8 5-4-2.8 0-5 1.8-5 4z"/>
-            <path d="M12 13c-3 0-5.5-2-5.5-4.5 3 0 5.5 2 5.5 4.5z"/>
-            <path d="M12 13c3 0 5.5-2 5.5-4.5-3 0-5.5 2-5.5 4.5z"/>
-            <path d="M7 20h10"/>
-          </svg>
-        </span>
+        <img class="header__logo-marca" src="./assets/images/sobre.webp" alt="" width="46" height="52">
         <span class="header__logo-textos">
           <span class="header__logo-nome">Sabor da Roça</span>
           <span class="header__logo-sub">Casa do Norte, Rio Pequeno</span>
@@ -263,7 +267,7 @@
           <div class="hero__meta">
             <p class="hero__status" id="status-aberto" role="status">
               <span class="hero__status-bolinha" aria-hidden="true"></span>
-              <span id="status-aberto-texto" data-nosnippet>Seg a sáb, 09h às 21h. Dom, 09h às 14h</span>
+              <span id="status-aberto-texto" data-nosnippet>Seg a sex, 9h–13h30 e 15h–21h. Sáb, 9h–21h. Dom, 9h–14h.</span>
             </p>
             <span class="hero__bairro">
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -697,7 +701,7 @@
             <details class="faq__item">
               <summary class="faq__pergunta">Qual é o horário de funcionamento?</summary>
               <div class="faq__resposta">
-                <p>A Sabor da Roça abre de <strong>segunda a sábado, das 9h às 21h</strong>, e aos <strong>domingos, das 9h às 14h</strong>.</p>
+                <p>De <strong>segunda a sexta, abrimos das 9h às 13h30 e das 15h às 21h</strong>, com pausa para almoço das 13h30 às 15h. Aos <strong>sábados, abrimos das 9h às 21h</strong> sem intervalo e, aos <strong>domingos, das 9h às 14h</strong>.</p>
               </div>
             </details>
 
@@ -754,7 +758,11 @@
                   <caption class="sr-only">Horários de funcionamento da Casa do Norte Sabor da Roça</caption>
                   <tbody>
                     <tr>
-                      <th scope="row">Segunda a sábado</th>
+                      <th scope="row">Segunda a sexta</th>
+                      <td>09:00 às 13:30<br>15:00 às 21:00</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Sábado</th>
                       <td>09:00 às 21:00</td>
                     </tr>
                     <tr>
@@ -879,7 +887,7 @@
     </a>
   </nav>
 
-  <script src="./js/script.js" defer></script>
+  <script src="./js/script.js?v=13" defer></script>
   <!-- 100% privacy-first analytics -->
   <script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
 </body>

@@ -29,8 +29,9 @@ Este projeto não inclui e-commerce, login, backend, banco de dados ou checkout.
 - WhatsApp: +55 11 92134-7467
 - Instagram: @saboor_da_roca
 - E-mail: sabordarocaca@gmail.com (reserva — não exibido no site)
-- Horário de funcionamento:
-  - Segunda a sábado: 09:00 às 21:00
+- Horário de funcionamento (America/Sao_Paulo):
+  - Segunda a sexta: 09:00 às 13:30 e 15:00 às 21:00
+  - Sábado: 09:00 às 21:00, sem intervalo
   - Domingo: 09:00 às 14:00
 - Formas de pagamento: Pix, cartão de crédito, cartão de débito e dinheiro
 - Retirada: no balcão, mediante pedido pelo WhatsApp
@@ -49,7 +50,7 @@ SABORDAROCA/
 │   └── style.css          # Estilos completos do layout + banner LGPD
 ├── js/
 │   └── script.js          # Interações: menu, carrossel, observadores, ano automático, LGPD
-├── sw.js                  # Service Worker para cache offline e fallback (v12)
+├── sw.js                  # Service Worker para cache offline e fallback (v13)
 ├── manifest.json          # PWA: start_url/scope /, sem orientation travada
 ├── CNAME                  # Domínio próprio: casadonortesabordaroca.com.br
 ├── assets/
@@ -171,7 +172,7 @@ Otimizações e qualidade de experiência implementadas:
 O projeto conta com:
 
 - `manifest.json` (nome, descrição, `lang: pt-BR`, `start_url/scope: /`, sem `orientation` travada, ícones 64/192/512 any + maskable separado)
-- `sw.js` v12 (network-first para HTML, stale-while-revalidate para ativos, fallback SVG para imagens, precache de `404.html` + `og-cover.jpg`)
+- `sw.js` v13 (network-first para HTML, stale-while-revalidate para ativos, fallback SVG para imagens, precache de `404.html` + `og-cover.jpg`)
 - ícones para 64x64 (favicon), 192x192 e 512x512 + `icon-maskable-512.png` com safe-zone
 - `apple-touch-icon` para iOS + `mobile-web-app-capable`
 - suporte para instalação em dispositivos móveis

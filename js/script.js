@@ -186,58 +186,68 @@
 
   /* ---------- Badge dinâmico de horário (fuso America/Sao_Paulo) ---------- */
   (function initStatusAberto() {
-    var el = document.getElementById('status-aberto');
-    var texto = document.getElementById('status-aberto-texto');
-    if (!el || !texto) {
+    const el = document.getElementById('status-aberto');
+    const texto = document.getElementById('status-aberto-texto');
+    if (!el || !texto || !Object.fromEntries) {
       return;
     }
 
-    function partesEmSP(data) {
-      try {
-        var fmt = new Intl.DateTimeFormat('pt-BR', {
-          timeZone: 'America/Sao_Paulo',
-          weekday: 'short',
-          hour: 'numeric',
-          minute: 'numeric',
-          hour12: false
-        });
-        var partes = fmt.formatToParts(data);
-        var out = { diaSemana: '', hora: 0, minuto: 0 };
-        partes.forEach(function (p) {
-          if (p.type === 'weekday') out.diaSemana = p.value;
-          if (p.type === 'hour') out.hora = parseInt(p.value, 10);
-          if (p.type === 'minute') out.minuto = parseInt(p.value, 10);
-        });
-        if (out.hora === 24) out.hora = 0;
-        return out;
-      } catch (e) {
-        return { diaSemana: '', hora: data.getHours(), minuto: data.getMinutes(), fallback: true, dia: data.getDay() };
+    let relogio;
+    try {
+      relogio = new Intl.DateTimeFormat('pt-BR', {
+        timeZone: 'America/Sao_Paulo',
+        weekday: 'long',
+        hour: '2-digit',
+        minute: '2-digit',
+        hourCycle: 'h23'
+      });
+      if (!relogio.formatToParts) return;
+    } catch {
+      // Sem suporte ao fuso da loja, mantém os horários fixos do HTML.
+      return;
+    }
+
+    function exibir(estado, mensagem) {
+      if (texto.textContent !== mensagem) {
+        el.dataset.estado = estado;
+        texto.textContent = mensagem;
       }
     }
 
-    function fmtHora(h) {
-      return String(h).padStart(2, '0') + 'h';
-    }
-
+    let timer;
     function atualizar() {
-      var agora = new Date();
-      var sp = partesEmSP(agora);
-      var ehDomingo = sp.fallback
-        ? sp.dia === 0
-        : sp.diaSemana.toLowerCase().indexOf('dom') === 0;
-      var hora = sp.hora + sp.minuto / 60;
-      var abre = 9;
-      var fecha = ehDomingo ? 14 : 21;
-      var aberto = hora >= abre && hora < fecha;
+      const agora = new Date();
+      const { weekday, hour, minute } = Object.fromEntries(
+        relogio.formatToParts(agora).map(parte => [parte.type, parte.value])
+      );
+      const minutos = Number(hour) * 60 + Number(minute);
+      const domingo = weekday === 'domingo';
+      const diaUtil = !domingo && weekday !== 'sábado';
 
-      el.setAttribute('data-estado', aberto ? 'aberto' : 'fechado');
-      texto.textContent = aberto
-        ? 'Aberto agora, fecha às ' + fmtHora(fecha)
-        : 'Fechado agora, abre às ' + fmtHora(abre);
+      if (minutos < 9 * 60) {
+        exibir('fechado', 'Fechado agora, abre hoje às 9h');
+      } else if (minutos >= (domingo ? 14 : 21) * 60) {
+        exibir('fechado', 'Fechado agora, abre amanhã às 9h');
+      } else if (diaUtil && minutos < 13 * 60 + 30) {
+        exibir('aberto', 'Aberto agora, fecha às 13h30 (almoço)');
+      } else if (diaUtil && minutos < 15 * 60) {
+        exibir('almoco', 'Fechado para almoço, volta às 15h');
+      } else {
+        exibir('aberto', domingo ? 'Aberto agora, fecha às 14h' : 'Aberto agora, fecha às 21h');
+      }
+
+      // Sincroniza com a virada do minuto, mesmo ao retomar uma aba suspensa.
+      clearTimeout(timer);
+      timer = setTimeout(atualizar, 60000 - (agora.getTime() % 60000));
     }
 
     atualizar();
-    setInterval(atualizar, 60000);
+    document.addEventListener('visibilitychange', function () {
+      if (!document.hidden) atualizar();
+    });
+    window.addEventListener('pageshow', function (evento) {
+      if (evento.persisted) atualizar();
+    });
   })();
 
   /* ---------- Barra fixa mobile (revela após a primeira dobra para não cortar o emblema) ---------- */

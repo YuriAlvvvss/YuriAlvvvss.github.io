@@ -366,14 +366,12 @@ img.imagem--indisponivel {
 }
 
 .header__logo-marca {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 40px;
+  width: 36px;
   height: 40px;
-  border-radius: 10px;
-  background-color: var(--cor-verde);
-  color: var(--cor-dourado);
+  flex-shrink: 0;
+  object-fit: cover;
+  object-position: 50% 44%;
+  border-radius: 8px;
   box-shadow: 0 4px 10px rgba(55, 64, 1, 0.18);
   transition: transform var(--transicao);
 }
@@ -518,6 +516,7 @@ img.imagem--indisponivel {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
+  text-wrap: balance;
   font-size: 0.85rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
@@ -541,13 +540,14 @@ img.imagem--indisponivel {
   box-shadow: 0 0 0 3px rgba(43, 122, 59, 0.18);
 }
 
-.hero__status[data-estado="fechado"] {
+.hero__status[data-estado="fechado"],
+.hero__status[data-estado="almoco"] {
   color: var(--cor-texto);
   border-color: var(--borda-quente-forte);
 }
 
 .hero__status[data-estado="fechado"] .hero__status-bolinha {
-  background-color: var(--cor-terra);
+  background-color: #C53030;
 }
 
 .hero__bairro {
@@ -1367,12 +1367,14 @@ img.imagem--indisponivel {
 }
 
 .horario-tabela th {
+  padding-right: 0.5rem;
   text-align: left;
   font-weight: 700;
 }
 
 .horario-tabela td {
   text-align: right;
+  white-space: nowrap;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
   color: var(--cor-verde);
@@ -1845,6 +1847,11 @@ img.imagem--indisponivel {
 }
 
 @media (min-width: 1024px) {
+  .header__logo-marca {
+    width: 46px;
+    height: 52px;
+  }
+
   .hero {
     padding: 2rem 0 2.4rem;
   }
