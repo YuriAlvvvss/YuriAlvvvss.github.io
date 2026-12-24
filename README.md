@@ -11,14 +11,14 @@ Site institucional responsivo e funcional, com:
 - navegação responsiva com menu mobile;
 - carrossel de imagens com navegação por teclado, clique e swipe em dispositivos touch;
 - suporte para redução de movimento e foco visível;
-- SEO com domínio próprio (`sabordaroca.me`), canonical, Open Graph e JSON-LD;
+- SEO com domínio próprio (`casadonortesabordaroca.com.br`), canonical, Open Graph e JSON-LD;
 - imagens otimizadas (13,9 MB → ~1 MB) com LCP priorizado;
 - integração com PWA via manifest e Service Worker;
 - fallback offline para páginas e imagens;
 - dados estruturados em JSON-LD para LocalBusiness;
 - botões de contato com WhatsApp, Instagram e Maps;
 - CTA de avaliação no Google;
-- cabeçalhos de segurança e cache via `_headers` (Cloudflare Pages).
+- publicação da raiz da branch `main` no GitHub Pages.
 
 Este projeto não inclui e-commerce, login, backend, banco de dados ou checkout. Ele funciona como uma vitrine digital para o negócio local.
 
@@ -45,15 +45,13 @@ O objetivo principal é transmitir a identidade da marca, apresentar os diferenc
 SABORDAROCA/
 ├── index.html              # Página principal do site
 ├── 404.html                # Página de erro com identidade + CTA (noindex)
-├── _redirects              # www -> apex 301 (Cloudflare Pages)
 ├── css/
 │   └── style.css          # Estilos completos do layout + banner LGPD
 ├── js/
 │   └── script.js          # Interações: menu, carrossel, observadores, ano automático, LGPD
-├── sw.js                  # Service Worker para cache offline e fallback (v5)
+├── sw.js                  # Service Worker para cache offline e fallback (v12)
 ├── manifest.json          # PWA: start_url/scope /, sem orientation travada
-├── _headers               # Cabeçalhos de segurança e cache (Cloudflare Pages)
-├── CNAME                  # Domínio próprio: sabordaroca.me
+├── CNAME                  # Domínio próprio: casadonortesabordaroca.com.br
 ├── assets/
 │   ├── favicon.png        # Favicon 64x64
 │   ├── icon-192.png       # Ícone PWA 192x192 (+ apple-touch-icon)
@@ -73,7 +71,7 @@ SABORDAROCA/
 │       ├── foto10.webp
 │       ├── foto11.webp
 │       └── sobre.webp     # Seção sobre (533x800, lazy)
-├── sitemap.xml            # Sitemap para SEO (sabordaroca.me)
+├── sitemap.xml            # Sitemap para SEO (casadonortesabordaroca.com.br)
 ├── robots.txt             # Orientações para crawlers
 ├── README.md              # Documentação do projeto
 └── .gitignore             # Arquivos ignorados pelo Git
@@ -87,7 +85,6 @@ SABORDAROCA/
 - JSON-LD para dados estruturados do negócio
 - Metadata SEO para Open Graph e Twitter Cards
 - PWA com manifest e Service Worker
-- Arquivo `_headers` para hardening e cache em Cloudflare Pages
 - Analytics: só Simple Analytics (anônimo, sem cookies, sem banner)
 
 ## Funcionalidades implementadas
@@ -138,30 +135,18 @@ http://localhost:8000
 
 ## Publicação e deploy
 
-Domínio oficial: `https://sabordaroca.me/` (via arquivo `CNAME`).
+O GitHub Pages publica a raiz (`/`) da branch `main`. O arquivo `CNAME` na raiz contém apenas o domínio `casadonortesabordaroca.com.br`.
 
-### GitHub Pages (deploy principal)
-
-Deploy padrão via GitHub Pages com domínio próprio. A URL canônica configurada no projeto é:
-
-```text
-https://sabordaroca.me/
-```
-
-Como o GitHub Pages não processa o arquivo `_headers`, as regras de segurança/cache ali definidas não são aplicadas por lá. O que vale no GitHub Pages é a camada de proteção dentro do código e as boas práticas de configuração do site.
-
-### Cloudflare Pages (opcional)
-
-O arquivo `_headers` é aplicado automaticamente no Cloudflare Pages e inclui hardening (CSP, HSTS, X-Frame-Options, etc.) e cache avançado (`/assets/` e `*.webp` imutáveis, `sw.js` sem cache). Recomendado se quiser a proteção completa descrita abaixo.
+URL canônica do site: `https://casadonortesabordaroca.com.br/`.
 
 ## SEO e acessibilidade
 
 Otimizações e qualidade de experiência implementadas:
 
 - meta description e título otimizados
-- canonical URL para `https://sabordaroca.me/`
+- canonical URL para `https://casadonortesabordaroca.com.br/`
 - Open Graph e Twitter Cards com imagem absoluta do domínio próprio
-- `robots.txt` e `sitemap.xml` apontando para `sabordaroca.me`
+- `robots.txt` e `sitemap.xml` apontando para `casadonortesabordaroca.com.br`
 - JSON-LD LocalBusiness com `url`, `image`, endereço, telefone e horários
 - skip link para navegação
 - foco visível em elementos interativos
@@ -186,7 +171,7 @@ Otimizações e qualidade de experiência implementadas:
 O projeto conta com:
 
 - `manifest.json` (nome, descrição, `lang: pt-BR`, `start_url/scope: /`, sem `orientation` travada, ícones 64/192/512 any + maskable separado)
-- `sw.js` v5 (network-first para HTML, stale-while-revalidate para ativos, fallback SVG para imagens, precache de `404.html` + `og-cover.jpg`)
+- `sw.js` v12 (network-first para HTML, stale-while-revalidate para ativos, fallback SVG para imagens, precache de `404.html` + `og-cover.jpg`)
 - ícones para 64x64 (favicon), 192x192 e 512x512 + `icon-maskable-512.png` com safe-zone
 - `apple-touch-icon` para iOS + `mobile-web-app-capable`
 - suporte para instalação em dispositivos móveis
@@ -197,17 +182,6 @@ O projeto conta com:
 
 - Só Simple Analytics (`scripts.simpleanalyticscdn.com`) no rodapé: contagem anônima, sem cookies, sem banner
 - Google Analytics removido de propósito em 09/09/2026: overkill para vitrine local, exigia banner LGPD e pesava o site
-- CSP liberando só Simple + WhatsApp/Instagram/Maps
-
-## Segurança (`_headers`)
-
-Aplicado no Cloudflare Pages (ignorado no GitHub Pages):
-
-- `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `frame-ancestors 'none'`
-- `Referrer-Policy: strict-origin-when-cross-origin`
-- `Strict-Transport-Security` com preload
-- `Content-Security-Policy` restritiva com exceção apenas para Simple Analytics + WhatsApp/Instagram/Maps
-- Sem `COOP`/`COEP`/`CORP` (removidos de propósito — quebravam os scripts externos sem ganho real para vitrine estática)
 
 ## Observações importantes
 
