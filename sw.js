@@ -1,9 +1,9 @@
 /* ========================================
    CASA DO NORTE SABOR DA ROÇA: Service Worker
-   Cache offline e performance (v13)
+   Cache offline e performance (v14)
    ======================================== */
 
-const NOME_CACHE = 'sabor-da-roca-v13';
+const NOME_CACHE = 'sabor-da-roca-v14';
 const URLS_CACHE = [
   './',
   './index.html',
